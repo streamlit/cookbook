@@ -22,6 +22,7 @@ For your convenience, we've categorized tool integrations by library name. For i
 | Tool | Description | Resources |
 | -- | -- | -- |
 | [Replit](https://github.com/streamlit/cookbook/tree/main/recipes/replit) | Build a statistical app that allow users select a suitable sample size for AB testing | [Video](https://youtu.be/CJ9E0Sm_hy4) |
+| [Primitive](./recipes/primitive) | Run a stock forecast locally and track a remote calculation across reruns without resubmitting it. | |
 
 
 ## 🏃 How to run the app?
